@@ -1856,10 +1856,10 @@ merge2@^1.3.0:
   resolved "https://registry.yarnpkg.com/merge2/-/merge2-1.4.1.tgz#4368892f885e907455a6fd7dc55c0c9d404990ae"
   integrity sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==
 
-microcms-js-sdk@^3.4.0:
-  version "3.4.0"
-  resolved "https://registry.yarnpkg.com/microcms-js-sdk/-/microcms-js-sdk-3.4.0.tgz#300faa20a54abd8d2122b48463870e1bc688d1a0"
-  integrity sha512-WJDHNHZlgyO7tzcEnnUaKOZDD3l5tnQjqDb32zWYt4H4auLbx+yc9yHHzcNn1vIGkF4xFW5gbLlZnlIDnMq0+A==
+microcms-js-sdk@^3.6.0:
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/microcms-js-sdk/-/microcms-js-sdk-3.6.0.tgz#8631ac9a32f065c3bf8780229408ac6e959f93e6"
+  integrity sha512-iRblW127XdfUY+eNypFU358G97gYJZkjg4656Lff/ThqYD1Wc3FB7kh4UB5zX7CgoEYya3chacM3SwBZPUzAFw==
   dependencies:
     async-retry "^1.3.3"
 
