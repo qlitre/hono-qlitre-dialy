@@ -1658,15 +1658,15 @@ hono-rate-limiter@^0.5.4:
   resolved "https://registry.yarnpkg.com/hono-rate-limiter/-/hono-rate-limiter-0.5.4.tgz#3753727bff79ce7a76500f9f9b1cfc092839e248"
   integrity sha512-P3/cscAmz1hA+MuM+Hn9gP/EyO2zWv2aXIFkVYuLZkPzrPa4oaWdVCS94vyDlsNBgeMnE/Hr2+LznIKQxrF0ng==
 
-hono@^4.13.14:
-  version "4.13.14"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-4.13.14.tgz#234489b07bd7bb7b069c9e362f4d39ca85376638"
-  integrity sha512-yhRLQ21U6qa9Hsu2N7Qcbh8tE+WKEcoErjIo56LeSGiGXGp9sA7UpE86Ui9uexb61KakiGwuHMn2QdV7w6i6kQ==
+hono@^5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.0.tgz#570c5fb569e9da7ad410d781cd1bdbb768a19ae3"
+  integrity sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==
 
-honox@^0.1.61:
-  version "0.1.61"
-  resolved "https://registry.yarnpkg.com/honox/-/honox-0.1.61.tgz#4db3f9d663cac0ab155483325fbb5d7df26eaed8"
-  integrity sha512-HMvVTyAIJYIWjHUvdowQvnMVA3I1HKeKD71TVCAKiTdUI+xU7cYRryMK+ASmnRb7lFV6Yak4/d1VqXjJnEYSvg==
+honox@^0.1.63:
+  version "0.1.63"
+  resolved "https://registry.yarnpkg.com/honox/-/honox-0.1.63.tgz#a911b9eae1ec55b15ff16a09f0237d41b07fcf83"
+  integrity sha512-lWxCkD5f6/FvrNkRPvNXU0uYxGrnnYGMd8jo3TWkbexmOh7ugKTxt94r4A3mDZEQpqm+AIQxOLBbRS5NBPzFLg==
   dependencies:
     "@babel/generator" "7.29.1"
     "@babel/parser" "7.29.3"
