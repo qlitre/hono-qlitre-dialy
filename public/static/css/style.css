@@ -195,3 +195,36 @@ li code {
   margin-top: var(--spacing-8);
   margin-bottom: var(--spacing-8);
 }
+
+/* ラッパー要素がないため、table自体をblockにして狭い画面で横スクロールさせる */
+.md table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin: var(--spacing-8) 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.md th,
+.md td {
+  min-width: 6em;
+  padding: var(--spacing-2) var(--spacing-3);
+  border: var(--border-1) var(--c-gray-300);
+  text-align: left;
+  vertical-align: top;
+}
+
+.md th {
+  background-color: var(--c-gray-100);
+  font-weight: bold;
+}
+
+/* microCMSはセル内のテキストをpで囲んで出力する */
+.md th p,
+.md td p {
+  margin: 0;
+  font-size: inherit;
+  line-height: 1.6;
+}
