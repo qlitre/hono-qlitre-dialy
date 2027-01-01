@@ -19,7 +19,7 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261201.1",
     "@hono/vite-build": "^1.11.1",
-    "@hono/vite-dev-server": "^0.26.1",
+    "@hono/vite-dev-server": "^0.27.0",
     "knip": "^6.50.0",
     "prettier": "^3.10.1",
     "typescript": "7.1.2",
