@@ -324,6 +324,11 @@
   resolved "https://registry.yarnpkg.com/@hono/node-server/-/node-server-1.19.11.tgz#dc419f0826dd2504e9fc86ad289d5636a0444e2f"
   integrity sha512-dr8/3zEaB+p0D2n/IUrlPF1HZm586qgJNXK1a9fhg/PzdtkK7Ksd5l312tJX2yBuALqDYBlG20QEbayqPyxn+g==
 
+"@hono/node-server@^2.2.0":
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/@hono/node-server/-/node-server-2.2.0.tgz#6651d4882778fdfd0fc13cf0176640cb9758bfc4"
+  integrity sha512-eRiJ2DMgLE5RPSUmU/MApJpXf5TqK3RnGdqXldPExzX/90FdXN4o92r4TDSXowMSEJ6HSNJB6XfBiuiGsqdP4g==
+
 "@hono/vite-build@^1.11.1":
   version "1.11.1"
   resolved "https://registry.yarnpkg.com/@hono/vite-build/-/vite-build-1.11.1.tgz#c604a3ae033e1efbd7c522320dec6a12abc63cc4"
@@ -337,12 +342,12 @@
     "@hono/node-server" "^1.19.11"
     minimatch "^9.0.3"
 
-"@hono/vite-dev-server@^0.26.1":
-  version "0.26.1"
-  resolved "https://registry.yarnpkg.com/@hono/vite-dev-server/-/vite-dev-server-0.26.1.tgz#714678e292a915c12a076506a99870ec659e09a7"
-  integrity sha512-OlcWoXjNogKiJhVwV/ftMK87UcsJmIBfmImSdI4e8to/ZdwNHrW9ddKw2OGHjXI5/uS2RaZr+2y+l8T9VFbCmw==
+"@hono/vite-dev-server@^0.27.0":
+  version "0.27.0"
+  resolved "https://registry.yarnpkg.com/@hono/vite-dev-server/-/vite-dev-server-0.27.0.tgz#970e2acae8135a973d0a0827dc197ff30dc72900"
+  integrity sha512-IimvTvRqAuHox70NXFEOPvQb3pLESkryJnCmS0I5s9gQt4eFtGxoQSv3xS1z/pJRnERXye26s3tewLO3U7vbUw==
   dependencies:
-    "@hono/node-server" "^1.19.11"
+    "@hono/node-server" "^2.2.0"
     minimatch "^9.0.3"
 
 "@img/colour@^1.1.0":
