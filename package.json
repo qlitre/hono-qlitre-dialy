@@ -8,7 +8,7 @@
     "deploy": "yarn build && wrangler deploy"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "hono": "^5.0.6",
     "hono-rate-limiter": "^0.5.4",
     "honox": "^0.1.64",
