@@ -1664,10 +1664,10 @@ hast-util-whitespace@^3.0.0:
   dependencies:
     "@types/hast" "^3.0.0"
 
-hono-rate-limiter@^0.5.4:
-  version "0.5.4"
-  resolved "https://registry.yarnpkg.com/hono-rate-limiter/-/hono-rate-limiter-0.5.4.tgz#3753727bff79ce7a76500f9f9b1cfc092839e248"
-  integrity sha512-P3/cscAmz1hA+MuM+Hn9gP/EyO2zWv2aXIFkVYuLZkPzrPa4oaWdVCS94vyDlsNBgeMnE/Hr2+LznIKQxrF0ng==
+hono-rate-limiter@^0.5.5:
+  version "0.5.5"
+  resolved "https://registry.yarnpkg.com/hono-rate-limiter/-/hono-rate-limiter-0.5.5.tgz#c6b354533a954f471097589a859ad20f6582c2cb"
+  integrity sha512-ukmCVpYmc70QNetah5FzMoHRVEp9JvqqpONm1G1GycWdvQ4q6vl0r53S5HTkNlIcue/On/u3FY6k/0+pWwPfzA==
 
 hono@^5.0.6:
   version "5.0.6"
